@@ -1,0 +1,25 @@
+.AppBar {
+    position: fixed; /* שיישאר תמיד למעלה כשגוללים */
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* שקיפות עדינה שמתאימה לרקע */
+    padding: 15px 0;
+    z-index: 1000; /* שיהיה מעל הכל */
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links a:hover {
+    color: #ffcc00; /* צבע זהוב כשעוברים עם העכבר */
+}

@@ -1,0 +1,35 @@
+/* RecipeDetail.css */
+.recipe-detail-container {
+    padding: 100px 20px 40px; /* רווח מלמעלה כדי שלא יוסתר על ידי ה-Navbar */
+    max-width: 800px;
+    margin: 0 auto; /* מרכז את התוכן */
+    text-align: right; /* יישור טקסט לעברית */
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.recipe-header h1 {
+    font-size: 3rem;
+    color: #333;
+    border-bottom: 3px solid #ffcc00; /* קו דקורטיבי מתחת לכותרת */
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.recipe-info {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    color: #666;
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.ingredients-section {
+    margin-top: 30px;
+}
+
+.ingredients-section h3 {
+    color: #444;
+    font-size: 1.8rem;
+}
